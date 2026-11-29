@@ -398,7 +398,7 @@
    "category": "Deep learning from scratch",
    "focus": "Write and train a small GPT in PyTorch on English and Telugu text",
    "level": "Expert",
-   "status": "Today",
+   "status": "Missed",
    "commits": 0
   },
   {
@@ -409,8 +409,8 @@
    "category": "Deep learning from scratch",
    "focus": "Implement attention variants (MHA, GQA, sliding window) and benchmark them",
    "level": "Expert",
-   "status": "Planned",
-   "commits": null
+   "status": "Today",
+   "commits": 0
   },
   {
    "day": 37,
