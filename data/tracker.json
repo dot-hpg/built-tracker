@@ -409,7 +409,7 @@
    "category": "Deep learning from scratch",
    "focus": "Implement attention variants (MHA, GQA, sliding window) and benchmark them",
    "level": "Expert",
-   "status": "Today",
+   "status": "Missed",
    "commits": 0
   },
   {
@@ -420,8 +420,8 @@
    "category": "Deep learning from scratch",
    "focus": "Train a small DDPM image model and visualise the denoising steps",
    "level": "Expert",
-   "status": "Planned",
-   "commits": null
+   "status": "Today",
+   "commits": 0
   },
   {
    "day": 38,
