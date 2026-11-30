@@ -420,7 +420,7 @@
    "category": "Deep learning from scratch",
    "focus": "Train a small DDPM image model and visualise the denoising steps",
    "level": "Expert",
-   "status": "Today",
+   "status": "Missed",
    "commits": 0
   },
   {
@@ -431,8 +431,8 @@
    "category": "Deep learning from scratch",
    "focus": "Preference-tune a small model with DPO and measure the change",
    "level": "Expert",
-   "status": "Planned",
-   "commits": null
+   "status": "Today",
+   "commits": 0
   },
   {
    "day": 39,
