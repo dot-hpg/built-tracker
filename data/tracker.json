@@ -431,7 +431,7 @@
    "category": "Deep learning from scratch",
    "focus": "Preference-tune a small model with DPO and measure the change",
    "level": "Expert",
-   "status": "Today",
+   "status": "Missed",
    "commits": 0
   },
   {
@@ -442,8 +442,8 @@
    "category": "Deep learning from scratch",
    "focus": "Reinforcement learning agent with PPO in a custom environment",
    "level": "Advanced",
-   "status": "Planned",
-   "commits": null
+   "status": "Today",
+   "commits": 0
   },
   {
    "day": 40,
