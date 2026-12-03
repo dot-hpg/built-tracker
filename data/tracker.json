@@ -442,7 +442,7 @@
    "category": "Deep learning from scratch",
    "focus": "Reinforcement learning agent with PPO in a custom environment",
    "level": "Advanced",
-   "status": "Today",
+   "status": "Missed",
    "commits": 0
   },
   {
@@ -453,8 +453,8 @@
    "category": "Deep learning from scratch",
    "focus": "Multi-GPU training with PyTorch DDP and Accelerate; scaling curves",
    "level": "Expert",
-   "status": "Planned",
-   "commits": null
+   "status": "Today",
+   "commits": 0
   },
   {
    "day": 41,
