@@ -486,7 +486,7 @@
    "category": "AI agents & LLM apps",
    "focus": "Agent, memory, tools and APIs for the AI Career Copilot",
    "level": "Expert",
-   "status": "Today",
+   "status": "Missed",
    "commits": 0
   },
   {
@@ -497,8 +497,8 @@
    "category": "Web & product",
    "focus": "Next.js dashboard with live agent traces and application pipeline",
    "level": "Advanced",
-   "status": "Planned",
-   "commits": null
+   "status": "Today",
+   "commits": 0
   },
   {
    "day": 45,
