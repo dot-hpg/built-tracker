@@ -475,7 +475,7 @@
    "category": "AI agents & LLM apps",
    "focus": "AI Career Copilot that joins JobPilot, FitCheck and RAG: architecture and spec",
    "level": "Advanced",
-   "status": "Today",
+   "status": "Missed",
    "commits": 0
   },
   {
@@ -486,8 +486,8 @@
    "category": "AI agents & LLM apps",
    "focus": "Agent, memory, tools and APIs for the AI Career Copilot",
    "level": "Expert",
-   "status": "Planned",
-   "commits": null
+   "status": "Today",
+   "commits": 0
   },
   {
    "day": 44,
