@@ -497,7 +497,7 @@
    "category": "Web & product",
    "focus": "Next.js dashboard with live agent traces and application pipeline",
    "level": "Advanced",
-   "status": "Today",
+   "status": "Missed",
    "commits": 0
   },
   {
@@ -508,8 +508,8 @@
    "category": "AI agents & LLM apps",
    "focus": "Evaluation suite, guardrails and red-team tests for the copilot",
    "level": "Expert",
-   "status": "Planned",
-   "commits": null
+   "status": "Today",
+   "commits": 0
   },
   {
    "day": 46,
