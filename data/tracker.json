@@ -508,7 +508,7 @@
    "category": "AI agents & LLM apps",
    "focus": "Evaluation suite, guardrails and red-team tests for the copilot",
    "level": "Expert",
-   "status": "Today",
+   "status": "Missed",
    "commits": 0
   },
   {
@@ -519,8 +519,8 @@
    "category": "MLOps & infra",
    "focus": "Production deploy with monitoring, cost limits and alerts",
    "level": "Expert",
-   "status": "Planned",
-   "commits": null
+   "status": "Today",
+   "commits": 0
   },
   {
    "day": 47,
