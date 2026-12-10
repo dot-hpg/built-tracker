@@ -530,7 +530,7 @@
    "category": "Web & product",
    "focus": "Demo video, launch page and announcement posts",
    "level": "Advanced",
-   "status": "Today",
+   "status": "Missed",
    "commits": 0
   },
   {
@@ -541,8 +541,8 @@
    "category": "Learning",
    "focus": "Review the numbers, refresh the portfolio and plan the next 48 days",
    "level": "Intermediate",
-   "status": "Planned",
-   "commits": null
+   "status": "Today",
+   "commits": 0
   }
  ]
 }
