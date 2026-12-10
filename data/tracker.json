@@ -519,7 +519,7 @@
    "category": "MLOps & infra",
    "focus": "Production deploy with monitoring, cost limits and alerts",
    "level": "Expert",
-   "status": "Today",
+   "status": "Missed",
    "commits": 0
   },
   {
@@ -530,8 +530,8 @@
    "category": "Web & product",
    "focus": "Demo video, launch page and announcement posts",
    "level": "Advanced",
-   "status": "Planned",
-   "commits": null
+   "status": "Today",
+   "commits": 0
   },
   {
    "day": 48,
